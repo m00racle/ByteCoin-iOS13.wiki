@@ -1,1 +1,5 @@
 .DS_Store
+
+# ignore scrap pages
+scrap.md
+**/scrap.md
